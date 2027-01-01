@@ -1,6 +1,15 @@
-# CalmDev
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/name-dark.svg">
+    <img src="images/name-light.svg" alt="CalmDev" width="360">
+  </picture>
+</p>
 
 Describe a feature once. CalmDev breaks it into tasks, runs coding agents in parallel in separate Git worktrees and brings the changes and test results together for review.
+
+<p align="center">
+  <img src="images/screenshot.webp" alt="A CalmDev plan for offline sync, showing which tasks run in parallel and which ones wait" width="878">
+</p>
 
 [Browse issues](https://github.com/calmdev-ai/CalmDev/issues) · [Report a bug](https://github.com/calmdev-ai/CalmDev/issues/new?body=App%20version%20and%20operating%20system%0A%0ASteps%20to%20reproduce%0A%0AExpected%20result%0A%0AActual%20result%0A) · [Suggest a feature](https://github.com/calmdev-ai/CalmDev/issues/new?body=What%20I%20want%20to%20do%0A%0AWhat%20gets%20in%20the%20way%0A%0ASuggested%20improvement%0A)
 
